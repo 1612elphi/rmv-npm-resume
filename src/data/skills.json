@@ -1,0 +1,56 @@
+{
+  "categories": [
+    {
+      "name": "design tools",
+      "icon": "🎨",
+      "color": "cyan",
+      "skills": [
+        "ps, ai, id, lr, pr, ae, fr",
+        "affinity & canva (groan)",
+        "sketch & figma",
+        "procreate, csp, pixelmator pro",
+        "resolve, fusion, fairlight",
+        "fontlab, glyphs"
+      ]
+    },
+    {
+      "name": "writing & content",
+      "icon": "✍️",
+      "color": "magenta",
+      "skills": [
+        "creative writing (prose)",
+        "screenwriting",
+        "copywriting",
+        "editing & proofing",
+        "transcribing",
+        "documentation"
+      ]
+    },
+    {
+      "name": "technical skills",
+      "icon": "💻",
+      "color": "green",
+      "skills": [
+        "html/css/js/ts, jsx/tsx",
+        "bash, fish, zsh, go, py, c#",
+        "react, nextjs, vue, kirby",
+        "postgres, mysql, classic sql",
+        "ci/cd, server conf, docker",
+        "macos, linux (systemd flavour)"
+      ]
+    },
+    {
+      "name": "soft skills",
+      "icon": "🌟",
+      "color": "yellow",
+      "skills": [
+        "project mgmt",
+        "client comms",
+        "problem causing",
+        "problem solving",
+        "tutoring & teaching",
+        "l1 english, l1 german"
+      ]
+    }
+  ]
+}

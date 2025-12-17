@@ -1,0 +1,27 @@
+{
+  "pretext": "shoot me an email. i respond pretty quickly. if you don't like email, tough luck, that's the main way to get in touch with me. but i also have other contact avenues.",
+  "email": "ruby@rmv.fyi",
+  "availability": "open to new projects, paid & open source. you can also make me an offer to hire me. minimum hiring tc €60k",
+  "contacts": [
+    {
+      "platform": "threads",
+      "handle": "   @1612elphi",
+      "url": "https://threads.net/1612elphi"
+    },
+    {
+      "platform": "instagram",
+      "handle": " @1612elphi",
+      "url": "https://instagram.com/1612elphi"
+    },
+    {
+      "platform": "bsky",
+      "handle": "      @delphi.rmv.fyi",
+      "url": "https://bsky.app/profile/delphi.rmv.fyi"
+    },
+    {
+      "platform": "tildes",
+      "handle": "    @delphi",
+      "url": "https://tildes.net/user/delphi"
+    }
+  ]
+}

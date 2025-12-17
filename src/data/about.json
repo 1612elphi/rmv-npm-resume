@@ -1,0 +1,32 @@
+{
+  "intro": "ruby morgan voigt is a graphic designer living in karlsruhe, germany. they've got eight years of experience in the field and a b.a. in vizcom & graphic design from hmkw frankfurt. ruby is available for freelance work and currently employed by the city of karlsruhe.",
+  "bio": "designers are not uniquely suited to solve society's problems, but we can make them look nicer. i believe those that can do that have an obligation to do so.\n\ndesign means to make things, even bad things, because nobody else will. it is a huge pain in the ass, similar to software development in that way, and the only reason to do it is because all other approaches have failed.\n\nmuch like protagonism, it is left to the young and the insane. there's reasonable evidence to believe i'm both.",
+  "field": [
+    "graphic design",
+    "print design & prepress",
+    "web design & ui/ux",
+    "novels & screenplays",
+    "digital art",
+    "essays, thoughts, ramblings"
+  ],
+  "tooling": [
+    "html/css/js, react (jsx/tsx), php",
+    "bash/zsh, fish, go, git",
+    "ps, ai, id, lr, pr, ae",
+    "affinity, canva (begrudgingly)",
+    "figma, sketch, invision",
+    "davinci resolve, fusion, fairlight",
+    "nikon z-series, fujifilm x-series"
+  ],
+  "interests": [
+    "brutalism, mid-century architecture",
+    "the corporate tech aesthetic of the 70s",
+    "public transit",
+    "socialism",
+    "radiohead, broken bells, aphex twin",
+    "3 hour video essays on niche topics",
+    "factory building games",
+    "fran lebowitz"
+  ],
+"whatisthis": "yeah i made a terminal app to put my resume on more screens. i thought it was funny but i fear the bit may have reached its natural end of life. anyways haha yes"
+}
